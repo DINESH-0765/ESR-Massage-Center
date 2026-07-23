@@ -1,0 +1,141 @@
+/*==========================
+      FADE ANIMATION
+==========================*/
+
+.fade-up{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:1s;
+
+}
+
+.fade-up.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+/*==========================
+        FLOAT
+==========================*/
+
+.float{
+
+animation:float 3s infinite ease-in-out;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+
+/*==========================
+      BUTTON GLOW
+==========================*/
+
+.primary-btn:hover,
+.book-btn:hover{
+
+box-shadow:0 0 30px rgba(200,164,93,.6);
+
+}
+
+
+/*==========================
+      IMAGE HOVER
+==========================*/
+
+.about img,
+.gallery img{
+
+transition:.6s;
+
+}
+
+.about img:hover,
+.gallery img:hover{
+
+transform:scale(1.05);
+
+}
+
+
+/*==========================
+      CARD EFFECT
+==========================*/
+
+.service-card,
+.price-card,
+.why-card,
+.testimonial-card{
+
+transition:.5s;
+
+}
+
+.service-card:hover,
+.price-card:hover,
+.why-card:hover,
+.testimonial-card:hover{
+
+box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+
+/*==========================
+      LOADER
+==========================*/
+
+.loader-logo{
+
+animation:pulse 1.3s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
