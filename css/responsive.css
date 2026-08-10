@@ -1,235 +1,287 @@
-/* ===========================
-      RESPONSIVE DESIGN
-=========================== */
+/*=========================================
+        PREMIUM RESPONSIVE FIXES
+=========================================*/
 
-/* Laptop */
+/* Large Tablet */
+@media (max-width: 992px){
 
-@media(max-width:1200px){
+    html{
+        overflow-x:hidden;
+    }
 
-.hero h1{
+    body{
+        overflow-x:hidden;
+    }
 
-font-size:58px;
+    .container{
+        width:92%;
+    }
 
-}
+    section{
+        padding:90px 0;
+    }
 
-.service-grid,
-.pricing-grid,
-.gallery-grid{
+    .hero{
+        min-height:100vh;
+        padding:120px 20px 80px;
+    }
 
-grid-template-columns:repeat(2,1fr);
+    .hero-content{
+        max-width:100%;
+    }
 
-}
+    .hero h1{
+        font-size:52px;
+        line-height:1.15;
+    }
 
-.why-grid{
+    .hero p{
+        font-size:18px;
+        margin:20px 0;
+    }
 
-grid-template-columns:repeat(2,1fr);
+    .hero-buttons{
+        gap:15px;
+    }
 
-}
+    .about-container,
+    .contact-wrapper{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
 
-}
+    .about-image{
+        order:-1;
+    }
 
+    .service-grid,
+    .pricing-grid,
+    .gallery-grid,
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
 
-/* Tablet */
+    .testimonial-grid{
+        grid-template-columns:1fr;
+    }
 
-@media(max-width:992px){
-
-.navbar{
-
-flex-direction:column;
-
-height:auto;
-
-padding:20px 0;
-
-}
-
-.nav-links{
-
-margin:20px 0;
-
-flex-wrap:wrap;
-
-justify-content:center;
-
-gap:20px;
-
-}
-
-.hero h1{
-
-font-size:48px;
-
-}
-
-.about-container{
-
-grid-template-columns:1fr;
-
-}
-
-.contact-wrapper{
-
-grid-template-columns:1fr;
-
-}
-
-.counter-grid{
-
-grid-template-columns:repeat(2,1fr);
-
-gap:40px;
+    .counter-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:35px;
+    }
 
 }
-
-.testimonial-grid{
-
-grid-template-columns:1fr;
-
-}
-
-}
-
 
 /* Mobile */
+@media (max-width:768px){
 
-@media(max-width:768px){
+    .container{
+        width:94%;
+    }
 
-.hero{
+    section{
+        padding:70px 0;
+    }
 
-padding:0 20px;
+    .hero{
+        min-height:100vh;
+        padding:120px 15px 60px;
+    }
+
+    .hero h1{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .primary-btn,
+    .secondary-btn{
+
+        width:100%;
+        max-width:280px;
+        text-align:center;
+
+    }
+
+    .section-title{
+
+        margin-bottom:45px;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+    .about-content h2{
+
+        font-size:34px;
+
+    }
+
+    .service-grid,
+    .pricing-grid,
+    .gallery-grid,
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .feature-box{
+
+        padding:22px;
+
+    }
+
+    .service-card,
+    .price-card,
+    .testimonial-card,
+    .why-card{
+
+        padding:28px;
+
+    }
+
+    .gallery-item img{
+
+        height:260px;
+
+    }
+
+    .contact-form,
+    .contact-info{
+
+        padding:28px;
+
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select{
+
+        font-size:16px;
+
+    }
+
+    footer{
+
+        padding:50px 0;
+
+    }
+
+    footer h2{
+
+        font-size:28px;
+
+    }
+
+    .social-icons{
+
+        display:flex;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:12px;
+
+    }
+
+    .whatsapp{
+
+        width:55px;
+        height:55px;
+        right:18px;
+        bottom:18px;
+
+    }
+
+    .call-btn{
+
+        width:55px;
+        height:55px;
+        right:18px;
+        bottom:88px;
+
+    }
+
+    .scroll-top{
+
+        left:18px;
+        bottom:18px;
+
+    }
 
 }
-
-.hero h1{
-
-font-size:38px;
-
-}
-
-.hero p{
-
-font-size:18px;
-
-}
-
-.hero-buttons{
-
-flex-direction:column;
-
-align-items:center;
-
-}
-
-.primary-btn,
-.secondary-btn{
-
-width:230px;
-
-text-align:center;
-
-}
-
-.service-grid,
-.pricing-grid,
-.gallery-grid,
-.why-grid{
-
-grid-template-columns:1fr;
-
-}
-
-.section-title h2{
-
-font-size:36px;
-
-}
-
-.about-content h2{
-
-font-size:38px;
-
-}
-
-.feature-box{
-
-padding:20px;
-
-}
-
-footer h2{
-
-font-size:32px;
-
-}
-
-.whatsapp,
-.call-btn{
-
-width:55px;
-
-height:55px;
-
-}
-
-}
-
 
 /* Small Mobile */
+@media (max-width:480px){
 
-@media(max-width:480px){
+    .hero h1{
 
-.logo{
+        font-size:30px;
 
-font-size:28px;
+    }
 
-}
+    .hero p{
 
-.hero h1{
+        font-size:15px;
 
-font-size:30px;
+    }
 
-}
+    .section-title h2{
 
-.hero p{
+        font-size:28px;
 
-font-size:16px;
+    }
 
-}
+    .about-content h2{
 
-.section-title h2{
+        font-size:28px;
 
-font-size:30px;
+    }
 
-}
+    .price{
 
-.about-content h2{
+        font-size:42px;
 
-font-size:32px;
+    }
 
-}
+    .counter h2{
 
-.price{
+        font-size:40px;
 
-font-size:42px;
+    }
 
-}
+    .gallery-item img{
 
-.counter h2{
+        height:220px;
 
-font-size:42px;
+    }
 
-}
+    .contact-form,
+    .contact-info{
 
-.contact-form{
+        padding:22px;
 
-padding:25px;
+    }
 
-}
+    .feature-box{
 
-.contact-info{
+        padding:18px;
 
-padding:25px;
-
-}
+    }
 
 }

@@ -1,0 +1,1259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #07111f;
+  color: #fff;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/*=========================================
+BACKGROUND
+=========================================*/
+
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -5;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(200, 164, 93, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(232, 200, 120, 0.25),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #0b0906, #171208, #080604);
+}
+
+/*=========================================
+GOLD GLOW
+=========================================*/
+
+.blue-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  left: -120px;
+  top: -120px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 164, 93, 0.45),
+    transparent 70%
+  );
+  filter: blur(90px);
+}
+
+.purple-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  right: -140px;
+  bottom: -140px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(232, 200, 120, 0.35),
+    transparent 70%
+  );
+  filter: blur(90px);
+}
+
+.cyan-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: 50%;
+  top: 20%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(200, 164, 93, 0.22),
+    transparent 75%
+  );
+  filter: blur(80px);
+}
+/*=========================================
+SECTION
+=========================================*/
+
+.pricing-section {
+  width: min(1280px, 95%);
+  margin: 0 auto;
+  padding: 35px 0;
+}
+
+/*=========================================
+HEADING
+=========================================*/
+
+.heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.heading span {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: rgba(200, 164, 93, 0.12);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #e8c878;
+  margin-bottom: 22px;
+  backdrop-filter: blur(12px);
+}
+
+.heading h1 {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.heading strong {
+  background: linear-gradient(90deg, #c8a45d, #e8c878, #fff1b8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heading p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.72);
+}
+/*=========================================
+CLOSE BUTTON
+=========================================*/
+
+.close-btn {
+  position: fixed;
+  top: 28px;
+  right: 35px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #c8a45d, #e8c878);
+  z-index: 999;
+  transition: 0.35s ease;
+}
+
+.close-btn span {
+  position: absolute;
+  width: 24px;
+  height: 3px;
+  border-radius: 50px;
+  background: #0b0906;
+}
+
+.close-btn span:first-child {
+  transform: rotate(45deg);
+}
+
+.close-btn span:last-child {
+  transform: rotate(-45deg);
+}
+
+.close-btn:hover {
+  transform: translateY(-4px) rotate(90deg);
+}
+
+/*=========================================
+CARDS
+=========================================*/
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+/*=========================================
+CARD
+=========================================*/
+
+.card {
+  position: relative;
+  width: 320px;
+  padding: 35px;
+  border-radius: 25px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(200, 164, 93, 0.25);
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  transition: 0.45s ease;
+}
+
+/*=========================================
+FEATURED CARD
+=========================================*/
+
+.featured {
+  transform: scale(1.05);
+  border: 1px solid rgba(232, 200, 120, 0.55);
+  box-shadow:
+    0 0 45px rgba(200, 164, 93, 0.25),
+    0 25px 70px rgba(0, 0, 0, 0.65);
+}
+
+/*=========================================
+HOVER
+=========================================*/
+
+.card:hover {
+  transform: translateY(-18px);
+  border-color: rgba(232, 200, 120, 0.8);
+  box-shadow:
+    0 35px 80px rgba(0, 0, 0, 0.65),
+    0 0 45px rgba(200, 164, 93, 0.35);
+}
+
+.featured:hover {
+  transform: scale(1.08) translateY(-18px);
+}
+
+.card .top,
+.card .price-box,
+.card ul,
+.card button {
+  transition: 0.45s ease;
+}
+
+.card:hover .top,
+.card:hover .price-box,
+.card:hover ul,
+.card:hover button {
+  transform: translateY(-8px);
+}
+/*=========================================
+GLASS OVERLAY
+=========================================*/
+
+.glass {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.03)
+  );
+  pointer-events: none;
+}
+
+/*=========================================
+SHINE
+=========================================*/
+
+.shine {
+  position: absolute;
+  top: -180%;
+  left: -70%;
+  width: 120px;
+  height: 350%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transform: rotate(25deg);
+  opacity: 0;
+  z-index: 15;
+}
+
+/*=========================================
+TOP CONTENT
+=========================================*/
+
+.top {
+  text-align: center;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 2;
+}
+
+.icon {
+  width: 78px;
+  height: 78px;
+  margin: auto;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 34px;
+  border-radius: 22px;
+  background: rgba(200, 164, 93, 0.12);
+  border: 1px solid rgba(232, 200, 120, 0.35);
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.35),
+    0 0 25px rgba(200, 164, 93, 0.25);
+}
+
+.top h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.top p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/*=========================================
+BADGE
+=========================================*/
+
+.badge {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #c8a45d, #e8c878);
+  color: #0b0906;
+  box-shadow: 0 8px 25px rgba(200, 164, 93, 0.45);
+  z-index: 20;
+}
+
+/*=========================================
+PRICE BOX
+=========================================*/
+
+.price-box {
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.old-price {
+  top: -30px;
+  position: relative;
+  display: inline-block;
+  font-size: 56px;
+  font-weight: 800;
+  transition: all 0.6s ease;
+}
+
+.old-price::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  bottom: 12px;
+  width: 0;
+  height: 4px;
+  background: #ff5555;
+  border-radius: 50px;
+  transform: rotate(-15deg);
+  transform-origin: left center;
+  box-shadow: 0 0 12px rgba(255, 85, 85, 0.8);
+  transition: width 0.5s ease;
+  z-index: 10;
+}
+
+.card.animate .old-price {
+  opacity: 0.55;
+  transform: scale(0.96);
+}
+
+.card.animate .old-price::after {
+  width: 125%;
+}
+
+.offer-price {
+  position: absolute;
+  bottom: 5px;
+  font-size: 40px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffffff, #ffe9a8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 0;
+  transform: translateY(25px) scale(0.75);
+  transition: all 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  filter: drop-shadow(0 0 15px rgba(232, 200, 120, 0.65))
+    drop-shadow(0 0 30px rgba(200, 164, 93, 0.55));
+}
+
+.card.animate .offer-price {
+  animation: offerShow 0.7s 0.6s forwards;
+}
+/*=========================================
+FEATURES
+=========================================*/
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+ul li {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/*=========================================
+BUTTON
+=========================================*/
+
+button {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  color: #0b0906;
+  background: linear-gradient(135deg, #c8a45d, #e8c878);
+  box-shadow: 0 12px 35px rgba(200, 164, 93, 0.35);
+  transition: 0.35s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(232, 200, 120, 0.55);
+}
+
+/*=========================================
+LIGHTNING
+=========================================*/
+
+.lightning {
+  position: absolute;
+  top: -220px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 0;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff, #e8c878, transparent);
+  box-shadow:
+    0 0 20px #e8c878,
+    0 0 45px #c8a45d;
+  opacity: 0;
+  z-index: 25;
+}
+
+/*=========================================
+FLASH
+=========================================*/
+
+.flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  z-index: 18;
+}
+
+/*=========================================
+SPARK
+=========================================*/
+
+.spark {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e8c878;
+  box-shadow: 0 0 15px #c8a45d;
+  pointer-events: none;
+  z-index: 40;
+}
+
+/*=========================================
+ACTIVE ANIMATION
+=========================================*/
+
+.card.animate .lightning {
+  animation: thunder 0.45s forwards;
+}
+.card.animate .flash {
+  animation: flash 0.3s forwards;
+}
+.card.animate .shine {
+  animation: shineMove 0.9s ease forwards;
+}
+.card.animate .old-price {
+  animation: priceBreak 0.9s forwards;
+}
+.card.animate .offer-price {
+  animation: offerShow 0.7s 0.6s forwards;
+}
+
+/*=========================================
+KEYFRAMES
+=========================================*/
+
+@keyframes thunder {
+  0% {
+    height: 0;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    height: 180px;
+    opacity: 0;
+  }
+}
+
+@keyframes flash {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.9;
+  }
+  60% {
+    opacity: 0.25;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes priceBreak {
+  100% {
+    text-decoration: line-through;
+    text-decoration-color: #ff5555;
+    text-decoration-thickness: 4px;
+    opacity: 0.55;
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes offerShow {
+  0% {
+    opacity: 0;
+    transform: translateY(25px) scale(0.7);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shineMove {
+  0% {
+    left: -70%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    left: 150%;
+    opacity: 0;
+  }
+}
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media (max-width: 992px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .featured {
+    transform: none;
+  }
+  .featured:hover {
+    transform: translateY(-18px);
+  }
+  .card {
+    width: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-section {
+    padding: 25px 0;
+  }
+  .heading h1 {
+    font-size: 38px;
+  }
+  .heading p {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+  .heading span {
+    font-size: 11px;
+    padding: 9px 16px;
+  }
+  .card {
+    width: 100%;
+    padding: 30px;
+  }
+  .old-price {
+    font-size: 44px;
+  }
+  .offer-price {
+    font-size: 38px;
+  }
+  .top h2 {
+    font-size: 24px;
+  }
+  .icon {
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+  }
+  .cards {
+    gap: 25px;
+  }
+}
+/*=========================================
+BOOK APPOINTMENT SECTION
+=========================================*/
+
+.appointment-section {
+  width: min(820px, 90%);
+  margin: 50px auto 30px;
+}
+
+.appointment-box {
+  position: relative;
+  padding: 35px 30px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.5),
+    0 0 35px rgba(200, 164, 93, 0.15);
+  overflow: hidden;
+}
+
+/* GOLD LIGHT EFFECT */
+
+.appointment-box::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  top: -150px;
+  right: -100px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(232, 200, 120, 0.3),
+    transparent 70%
+  );
+  filter: blur(45px);
+}
+
+.appointment-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.appointment-content span {
+  display: inline-block;
+  padding: 7px 18px;
+  border-radius: 50px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #e8c878;
+  background: rgba(200, 164, 93, 0.12);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  margin-bottom: 15px;
+}
+
+.appointment-content h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #ffffff, #e8c878);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.appointment-content p {
+  max-width: 500px;
+  margin: auto;
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 22px;
+}
+
+/* APPOINTMENT BUTTON */
+
+.appointment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0b0906;
+  background: linear-gradient(135deg, #c8a45d, #e8c878);
+  box-shadow: 0 15px 35px rgba(200, 164, 93, 0.35);
+  transition: 0.35s ease;
+}
+
+.appointment-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(232, 200, 120, 0.55);
+}
+
+@media (max-width: 600px) {
+  .appointment-section {
+    width: 90%;
+  }
+
+  .appointment-box {
+    padding: 30px 20px;
+  }
+
+  .appointment-content h2 {
+    font-size: 26px;
+  }
+
+  .appointment-content p {
+    font-size: 14px;
+  }
+
+  .appointment-btn {
+    width: 100%;
+  }
+}
+/*=========================================
+FAQ SECTION
+=========================================*/
+
+.faq-section {
+  width: min(850px, 90%);
+  margin: 55px auto 50px;
+}
+
+/*=========================================
+FAQ HEADING
+=========================================*/
+
+.faq-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.faq-heading span {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #e8c878;
+  background: rgba(200, 164, 93, 0.12);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  margin-bottom: 15px;
+}
+
+.faq-heading h2 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #ffffff, #e8c878);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.faq-heading p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+/*=========================================
+FAQ CONTAINER
+=========================================*/
+
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/*=========================================
+FAQ ITEM
+=========================================*/
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(200, 164, 93, 0.25);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(20px);
+  transition: 0.35s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(232, 200, 120, 0.7);
+  box-shadow: 0 0 30px rgba(200, 164, 93, 0.18);
+}
+
+/*=========================================
+QUESTION BUTTON
+=========================================*/
+
+.faq-question {
+  width: 100%;
+  height: auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.faq-question span {
+  font-size: 26px;
+  font-weight: 300;
+  color: #e8c878;
+  transition: 0.35s ease;
+}
+
+/*=========================================
+ANSWER
+=========================================*/
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease;
+}
+
+.faq-answer p {
+  padding: 0 24px 20px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/*=========================================
+ACTIVE FAQ
+=========================================*/
+
+.faq-item.active {
+  border-color: rgba(232, 200, 120, 0.75);
+  box-shadow: 0 0 35px rgba(200, 164, 93, 0.25);
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg);
+}
+
+@media (max-width: 600px) {
+  .faq-section {
+    width: 90%;
+  }
+
+  .faq-heading h2 {
+    font-size: 28px;
+  }
+
+  .faq-heading p {
+    font-size: 14px;
+  }
+
+  .faq-question {
+    padding: 16px 18px;
+    font-size: 14px;
+  }
+
+  .faq-answer p {
+    padding: 0 18px 18px;
+  }
+}
+/*=========================================
+        BOOKING CTA
+=========================================*/
+
+.booking-cta{
+
+width:min(1100px,92%);
+
+margin:70px auto 40px;
+
+}
+
+.cta-box{
+
+padding:60px 40px;
+
+border-radius:30px;
+
+text-align:center;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(200,164,93,.25);
+
+backdrop-filter:blur(22px);
+
+-webkit-backdrop-filter:blur(22px);
+
+box-shadow:
+0 25px 70px rgba(0,0,0,.45);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.cta-box::before{
+
+content:"";
+
+position:absolute;
+
+width:320px;
+
+height:320px;
+
+top:-180px;
+
+right:-120px;
+
+border-radius:50%;
+
+background:radial-gradient(circle,
+rgba(232,200,120,.22),
+transparent 70%);
+
+filter:blur(60px);
+
+}
+
+.cta-box span{
+
+display:inline-block;
+
+padding:10px 20px;
+
+border-radius:50px;
+
+background:rgba(200,164,93,.12);
+
+border:1px solid rgba(200,164,93,.30);
+
+color:#e8c878;
+
+font-size:12px;
+
+font-weight:700;
+
+letter-spacing:2px;
+
+margin-bottom:20px;
+
+}
+
+.cta-box h2{
+
+font-size:46px;
+
+font-weight:800;
+
+margin-bottom:18px;
+
+}
+
+.cta-box h2 strong{
+
+background:linear-gradient(
+90deg,
+#c8a45d,
+#e8c878,
+#fff1b8
+);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+.cta-box p{
+
+max-width:650px;
+
+margin:auto;
+
+line-height:1.9;
+
+color:rgba(255,255,255,.72);
+
+margin-bottom:35px;
+
+}
+
+.cta-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.cta-btn{
+
+text-decoration:none;
+
+padding:15px 34px;
+
+border-radius:50px;
+
+background:linear-gradient(
+135deg,
+#c8a45d,
+#e8c878
+);
+
+color:#111;
+
+font-weight:700;
+
+transition:.35s;
+
+box-shadow:
+0 15px 35px rgba(200,164,93,.30);
+
+}
+
+.cta-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+.secondary{
+
+background:transparent;
+
+border:1px solid rgba(200,164,93,.35);
+
+color:#fff;
+
+}
+
+.secondary:hover{
+
+background:rgba(200,164,93,.12);
+
+}
+
+@media(max-width:768px){
+
+.cta-box{
+
+padding:45px 25px;
+
+}
+
+.cta-box h2{
+
+font-size:34px;
+
+}
+
+.cta-buttons{
+
+flex-direction:column;
+
+}
+
+.cta-btn{
+
+width:100%;
+
+}
+
+}
+/*=========================================
+FOOTER
+=========================================*/
+
+.footer {
+  width: 100%;
+  margin-top: 55px;
+  padding: 45px 5% 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(200, 164, 93, 0.25);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+/*=========================================
+FOOTER BOX
+=========================================*/
+
+.footer-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-box h2 {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  background: linear-gradient(90deg, #c8a45d, #e8c878);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-box h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #e8c878;
+  margin-bottom: 8px;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.brand-box p {
+  max-width: 250px;
+}
+
+/*=========================================
+FOOTER LINKS
+=========================================*/
+
+.footer-box a {
+  text-decoration: none;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  transition: 0.35s ease;
+}
+
+.footer-box a:hover {
+  color: #e8c878;
+  transform: translateX(5px);
+}
+
+/*=========================================
+FOOTER BOTTOM
+=========================================*/
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding-top: 20px;
+  text-align: center;
+  border-top: 1px solid rgba(200, 164, 93, 0.18);
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/*=========================================
+FOOTER HOVER GLOW
+=========================================*/
+
+.footer:hover {
+  box-shadow: 0 -20px 60px rgba(200, 164, 93, 0.12);
+}
+
+/*=========================================
+RESPONSIVE
+=========================================*/
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 25px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-box h2 {
+    font-size: 34px;
+  }
+}

@@ -363,7 +363,7 @@ ul {
         PRICING
 =============================*/
 
-.pricing {
+/* .pricing {
   padding: 120px 0;
   background: white;
 }
@@ -439,7 +439,7 @@ ul {
 
 .price-btn:hover {
   background: #204e4a;
-}
+} */
 /*============================
         GALLERY
 =============================*/
@@ -1010,7 +1010,7 @@ position:relative;
 .nav-links a::after{
 content:"";
 position:absolute;
-bottom:-8px;
+bottom:-5px;
 left:50%;
 width:0;
 height:2px;
@@ -1047,4 +1047,225 @@ transform:translateY(-8px) rotate(360deg);
 
 .scroll-top:hover{
 transform:translateY(-8px);
+}
+/*=========================================
+        PREMIUM RESPONSIVE NAVBAR
+=========================================*/
+
+.menu-toggle{
+
+display:none;
+
+width:45px;
+
+height:45px;
+
+cursor:pointer;
+
+position:relative;
+
+z-index:1001;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+gap:6px;
+
+}
+
+.menu-toggle span{
+
+width:30px;
+
+height:3px;
+
+background:#fff;
+
+border-radius:10px;
+
+transition:.4s;
+
+}
+
+/* X Animation */
+
+.menu-toggle.active span:nth-child(1){
+
+transform:translateY(9px) rotate(45deg);
+
+}
+
+.menu-toggle.active span:nth-child(2){
+
+opacity:0;
+
+}
+
+.menu-toggle.active span:nth-child(3){
+
+transform:translateY(-9px) rotate(-45deg);
+
+}
+
+/* Desktop */
+
+.desktop-book{
+
+display:inline-flex;
+
+}
+
+.mobile-book{
+
+display:none;
+
+}
+
+/* Active Link */
+
+.nav-links a.active{
+
+color:#C8A45D;
+
+}
+
+.nav-links a.active::after{
+
+width:100%;
+
+}
+
+/* Glass */
+
+.header{
+
+transition:.4s;
+
+}
+
+.header.scrolled{
+
+background:rgba(20,20,20,.82);
+
+backdrop-filter:blur(20px);
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+/*==========================
+        MOBILE
+==========================*/
+
+@media(max-width:992px){
+
+.navbar{
+
+height:80px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.menu-toggle{
+
+display:flex;
+
+}
+
+.desktop-book{
+
+display:none;
+
+}
+
+.mobile-book{
+
+display:block;
+
+margin-top:25px;
+
+}
+
+.nav-links{
+
+position:fixed;
+
+top:80px;
+
+left:-100%;
+
+width:100%;
+
+height:calc(100vh - 80px);
+
+background:rgba(20,20,20,.96);
+
+backdrop-filter:blur(20px);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:flex-start;
+
+align-items:center;
+
+padding-top:50px;
+
+gap:30px;
+
+transition:.45s ease;
+
+z-index:999;
+
+}
+
+.nav-links.active{
+
+left:0;
+
+}
+
+.nav-links li{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.nav-links a{
+
+font-size:20px;
+
+font-weight:600;
+
+color:#fff;
+
+}
+
+.mobile-book .book-btn{
+
+width:220px;
+
+text-align: center;
+
+}
+
+body.menu-open{
+
+overflow:hidden;
+
+}
+
 }
